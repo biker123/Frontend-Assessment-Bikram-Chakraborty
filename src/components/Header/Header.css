@@ -1,0 +1,124 @@
+.header-main-sec {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    z-index: 9;
+}
+
+.responsive-contacts-sec,
+.nav-btn-responsive,
+.close-nav-icon-responsive {
+    display: none;
+    visibility: hidden;
+    opacity: 0;
+}
+
+.header-inner-sec {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.logo-sec img {
+    max-width: 170px;
+    max-height: 170px;
+    margin-top: -4px;
+    object-fit: contain;
+}
+
+/* topbar css */
+
+.topbar-sec-inr {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.topbar-contacts-sec a {
+    border-right: 1px solid #242424;
+    margin: 0 0 0 15px;
+    padding: 0 15px 0 0;
+}
+
+.topbar-contacts-sec a span {
+    position: relative;
+    top: 3px;
+    margin-right: 6px;
+}
+
+.topbar-contacts-sec a:hover {
+    color: #563880;
+    text-decoration: underline;
+}
+
+.topbar-contacts-sec a:first-child {
+    margin-left: 0;
+}
+
+.topbar-contacts-sec select {
+    border: 1px solid #a3a3a3;
+    outline: none;
+    margin: 0 15px 0 15px;
+    padding: 8px 40px 8px 12px;
+    background: url("../../assets/arw.png") no-repeat;
+    background-position: right 12px center;
+    appearance: none;
+}
+
+.topbar-right-social-sec a:not(:last-child) {
+    border-right: 1px solid #fff;
+}
+
+.topbar-right-social-sec {
+    display: flex;
+    align-items: center;
+}
+
+
+/* navbar css */
+
+.navbar-inner-menu-sec {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(255, 255, 255);
+}
+
+.navbar-inner-menu-sec a:not(:last-child) {
+    border-right: 1px dashed #a9a9a9;
+}
+
+.navbar-inner-menu-sec a {
+    padding: 10px 10px;
+    min-width: 150px;
+    text-align: center;
+    position: relative;
+    transition: 0.4s ease-in-out;
+}
+
+.navbar-inner-menu-sec a::before {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 0px;
+    height: 2px;
+    background: #fff;
+    content: "";
+    transition: 0.4s;
+}
+
+.navbar-inner-menu-sec a:hover {
+    color: #fff;
+    background: #563880;
+}
+
+.navbar-inner-menu-sec a:hover::before {
+    width: 100%;
+}
+
+.active-nav-link {
+    color: #fff;
+    background: #563880;
+}
